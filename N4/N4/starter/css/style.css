@@ -80,7 +80,7 @@ h1 {
 
 @media (min-width: 1024px) {
   .tour-card {
-    flex: 1 1 200px;
+    flex: 1 1 22%;
   }
 }
 
